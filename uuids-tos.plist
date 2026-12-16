@@ -67,6 +67,20 @@
 	</dict>
 	<dict>
 		<key>EndDate</key>
+		<date>2027-01-15T15:59:59Z</date>
+		<key>Extra</key>
+		<integer>1</integer>
+    	<key>LeaderBoard</key>
+    	<integer>0</integer>
+    	<key>AutoVictory</key>
+    	<integer>1</integer>
+    	<key>AutoP</key>
+    	<integer>1</integer>
+		<key>UUID</key>
+		<string>B22D7112-963E-47BB-8014-6894059903F6</string>
+	</dict>
+	<dict>
+		<key>EndDate</key>
 		<date>2027-01-04T15:59:59Z</date>
 		<key>Extra</key>
 		<integer>1</integer>
